@@ -1,4 +1,4 @@
 # Profile-Verification-Form
 
-A React-based form for verifying and submitting user profile information.
-It will be built with React and designed to provide a clear, user-friendly verification experience.
+This React application lets users review and verify their profile details.
+The form is built to offer a simple, responsive, and user-friendly experience.
